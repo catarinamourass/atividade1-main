@@ -1,0 +1,32 @@
+/*Sintaxe CSS - Regra CSS*/
+/*elemento {propriedade:valor;  }*/
+
+/*Reset do CSS*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*Determina a largura em % da largura do elemento pai*/
+header,footer {width: 100%;
+/*margin-left: 10%;*/ 
+} 
+
+header {background-color: rgb(99, 168, 170);}
+nav {background-color: chocolate;}
+main {
+    background-color: aqua;
+    width: 80%;
+    margin: 0 auto;
+}
+/*section {background-color: bisque;}*/
+footer {background-color: #008000;}
+#nossa_historia {background-color: darkslateblue;}
+
+#agrupamento {
+width: 50%;
+background-color: antiquewhite;
+margin: 0 auto;
+text-align: center;
+}
